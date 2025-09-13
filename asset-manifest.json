@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/command-guide/static/css/main.851cf5e7.css",
+    "main.js": "/command-guide/static/js/main.0cc4556f.js",
+    "static/js/453.28eac309.chunk.js": "/command-guide/static/js/453.28eac309.chunk.js",
+    "index.html": "/command-guide/index.html",
+    "main.851cf5e7.css.map": "/command-guide/static/css/main.851cf5e7.css.map",
+    "main.0cc4556f.js.map": "/command-guide/static/js/main.0cc4556f.js.map",
+    "453.28eac309.chunk.js.map": "/command-guide/static/js/453.28eac309.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.851cf5e7.css",
+    "static/js/main.0cc4556f.js"
+  ]
+}
